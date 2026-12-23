@@ -19,8 +19,8 @@
   const IS_ZH = navigator.language.toLowerCase().startsWith('zh');
   const GITHUB_API_PREFIX = 'https://api.github.com/repos/';
   const DEMO_CONFIG = {
-    owner: 'kyroli',
-    repo: 'kyroli.github.io',
+    owner: 'nypasu',
+    repo: 'nypasu.github.io',
     token: 'demo-session-token'
   };
   const DEMO_INITIAL_SHA = 'demo-v1';
