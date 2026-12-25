@@ -4,5 +4,5 @@ Session-only live demo for [nypasu/nypasu.github.io](https://github.com/nypasu/n
 
 ## How It Works
 
-- Loads [`shim.js`](./shim.js) first to isolate storage to `sessionStorage`, block cross-tab `storage` events, preload sample bookmarks, and intercept `https://api.github.com/repos/` requests locally in the browser tab.
-- Fetches the same-origin main site entry (`https://nypasu.github.io/`) at runtime in [`index.html`](./index.html) and loads its built stylesheets and module scripts directly, keeping the demo synchronized with the main site without rebuilding.
+- Loads [`shim.js`](./shim.js) first to isolate `localStorage` into `sessionStorage`, block cross-tab `storage` events from the main site, and seed sample bookmarks once per tab session.
+- Fetches the same-origin main site entry (`https://nypasu.github.io/`) at runtime in [`index.html`](./index.html) and loads its built stylesheets, favicon, and module scripts directly so the demo stays in sync without rebuilding.

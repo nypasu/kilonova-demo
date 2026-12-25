@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light dark">
-    <link rel="preconnect" href="https://wsrv.nl">
+    <meta name="theme-color" content="#f4f4f5">
+    <link rel="preconnect" href="https://a.favicon.im">
     <title>Kilonova - Personal Startpage</title>
 
     <script src="./shim.js"></script>
@@ -12,18 +13,18 @@
       const saved = localStorage.getItem('nav_theme');
       if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
         document.documentElement.classList.add('dark');
+        document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0f0f11');
       }
     </script>
     <style>
       :root:not([data-ready]) {
         color-scheme: light;
-        background-color: oklch(96.7% 0.001 286.4);
+        background-color: #f4f4f5;
+        color: #18181b;
         &.dark {
           color-scheme: dark;
-          background-color: oklch(14.1% 0.005 285.8);
-        }
-        #kilonova-demo-pill {
-          visibility: hidden;
+          background-color: #0f0f11;
+          color: #f4f4f5;
         }
       }
     </style>
